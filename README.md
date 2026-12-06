@@ -108,3 +108,7 @@ graph TD
 
 ---
 > "Geleceğin dünyası API'lar üzerine inşa edilecek. Bu dünyada bir mimar mı olacaksınız yoksa sadece bir kullanıcı mı?"
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
